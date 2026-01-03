@@ -1,0 +1,2 @@
+# MeningSoddaSayt.html
+salom dunyo
